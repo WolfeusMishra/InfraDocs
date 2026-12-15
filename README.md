@@ -4,6 +4,17 @@ InfraDocs is a portfolio RAG application for infrastructure documentation. It in
 
 > Demo only: included documents are synthetic. Do not add employer, customer, personal, or proprietary information.
 
+## Review the prototype
+
+```mermaid
+flowchart LR
+    N0["Runbook question"] --> N1["Retrieval"] --> N2["Cited passages"] --> N3["Optional summary"]
+```
+
+Pick a procedure from a sample runbook. Ask about it in different words and compare each citation with the original passage. Then ask for a detail the runbook leaves out. Check whether the answer makes that gap clear.
+
+[Run locally](#quick-start) · [Check the tests](#tests)
+
 ## Features
 - Markdown/text ingestion and overlapping chunks with source metadata.
 - Semantic embeddings using `sentence-transformers/all-MiniLM-L6-v2`.
