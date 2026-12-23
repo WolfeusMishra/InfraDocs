@@ -1,10 +1,10 @@
 """Sentence-Transformer embeddings stored in a persistent Chroma collection."""
 from __future__ import annotations
-import chromadb
-from sentence_transformers import SentenceTransformer
 
 class SemanticIndex:
     def __init__(self, records, collection_name="infradocs", persist_dir=".chroma"):
+        import chromadb
+        from sentence_transformers import SentenceTransformer
         self.model=SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
         self.client=chromadb.PersistentClient(path=persist_dir)
         self.collection=self.client.get_or_create_collection(
