@@ -26,7 +26,7 @@ Pick a procedure from a sample runbook. Ask about it in different words and comp
 ## Quick start
 Python 3.10+:
 ```bash
-git clone https://github.com/OnlineAnuragMishra/InfraDocs.git
+git clone https://github.com/WolfeusMishra/InfraDocs.git
 cd InfraDocs
 python -m venv .venv
 # Windows: .venv\Scripts\activate
