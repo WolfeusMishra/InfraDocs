@@ -1,5 +1,7 @@
 # InfraDocs — Enterprise RAG Knowledge Assistant
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 InfraDocs is a portfolio RAG application for infrastructure documentation. It ingests Markdown/text runbooks, chunks them with overlap, embeds chunks with Sentence Transformers, stores vectors in ChromaDB, retrieves relevant passages, and returns cited evidence. Optional OpenAI-compatible generation summarizes only retrieved evidence.
 
 > Demo only: included documents are synthetic. Do not add employer, customer, personal, or proprietary information.
